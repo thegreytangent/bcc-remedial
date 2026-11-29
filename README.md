@@ -26,7 +26,7 @@ Follow these instructions carefully:
 
 Create your database based on the following ERD:
 
-![Student Management System ERD](images/student-management-erd.png)
+![Student Management System ERD]("https://www.pasteboard.co/8ESonigNtMCx.png")
 
 *Note: Refer to the ERD image provided in this repository.*
 
@@ -38,8 +38,6 @@ Create your database based on the following ERD:
 | 1 | John | Doe | 2000-01-15 | Edit / Delete |
 | 2 | Jane | Smith | 2001-05-20 | Edit / Delete |
 | 3 | Mark | Santos | 2000-09-10 | Edit / Delete |
-
-![Sample Student Management System Output](https://www.pasteboard.co/8ESonigNtMCx.png)
 
 
 ## Grading and Evaluation
