@@ -26,7 +26,7 @@ Follow these instructions carefully:
 
 Create your database based on the following ERD:
 
-![Student Management System ERD]("https://www.pasteboard.co/8ESonigNtMCx.png")
+![Student Management System ERD](https://www.pasteboard.co/8ESonigNtMCx.png)
 
 *Note: Refer to the ERD image provided in this repository.*
 
